@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vanderli Rodrigues, desenvolvedor full stack</title>
+<meta name="description" content="Portfólio de Vanderli Rodrigues, desenvolvedor full stack com experiência em Java, Angular, microsserviços e integrações bancárias.">
+<meta name="theme-color" content="#0b4da2">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Vanderli Rodrigues, desenvolvedor full stack">
+<meta property="og:description" content="Portfólio de Vanderli Rodrigues, desenvolvedor full stack com experiência em Java, Angular, microsserviços e integrações bancárias.">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script src="azulejos.js" defer></script>
+</head>
+<body>
+<header class="abertura">
+  <div class="texto">
+    <div class="topo"><strong>Vanderli Rodrigues</strong>
+      <nav aria-label="Principal"><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#contato">Contato</a></nav></div>
+    <div class="mensagem">
+      <h1>Desenvolvo sistemas bancários, do servidor ao caixa eletrônico.</h1>
+      <p>Sou desenvolvedor full stack, com experiência em Java, Angular, microsserviços e integrações bancárias.</p>
+      <div class="acoes"><a class="botao" href="#projetos">Ver projetos</a><a class="elo" href="https://github.com/vanderlivrlj">GitHub</a></div>
+    </div>
+  </div>
+  <div class="parede" aria-hidden="true"></div>
+</header>
+<main>
+<section class="destaque" id="projetos"><div class="largura">
+  <h2>Nuvora Finanças</h2>
+  <div><p>Sistema web de controle financeiro pessoal. Organiza entradas, gastos fixos, investimentos e faturas do cartão, com painel mensal e relatórios por categoria.</p>
+  <p class="tec">Java 25, Spring Boot, PostgreSQL, React e Docker</p></div>
+  <div class="fotos"><img class="pc" width="1366" height="860" src="img/nuvora-computador.webp" alt="Painel do Nuvora no computador, com entradas, saídas e saldo do mês"><img class="cel" width="390" height="844" src="img/nuvora-celular.webp" alt="O mesmo painel no celular"></div>
+</div></section>
+<section class="lista"><div class="largura">
+  <h2>Outros projetos</h2>
+  <article class="projeto" data-m="a0i a1i a3i a2k"><div class="mosaico" aria-hidden="true"></div>
+    <div><h3>Agentes comunitários de saúde</h3><p>Aplicativo móvel para os agentes de Luziânia (GO) registrarem cadastros e visitas domiciliares, com painel web para acompanhar os dados. Foi meu trabalho de conclusão de curso.</p></div>
+    <div class="lado"><p class="tec">Java, Spring Boot, Angular, Ionic</p><span>Código privado</span></div></article>
+  <article class="projeto" data-m="d0i d1i d1i d0i"><div class="mosaico" aria-hidden="true"></div>
+    <div><h3>Chat em tempo real</h3><p>Troca de mensagens com indicador de digitação, confirmação de leitura e resposta automática para quem está offline. Criei o projeto para demonstrar, em uma palestra, conceitos de IA agêntica.</p></div>
+    <div class="lado"><p class="tec">Java 25, Spring Boot, WebSocket</p><a href="https://github.com/vanderlivrlj/chat-messenger">Ver código</a></div></article>
+  <article class="projeto" data-m="q2i q3i q1i q0i"><div class="mosaico" aria-hidden="true"></div>
+    <div><h3>Pokédex</h3><p>Catálogo de Pokémon que consome uma API REST pública. Serviu de material para um curso de Angular no Instituto Federal de Goiás.</p></div>
+    <div class="lado"><p class="tec">Angular, TypeScript</p><a href="https://github.com/vanderlivrlj/pokedex-ifg">Ver código</a></div></article>
+</div></section>
+<section class="carreira" id="experiencia"><div class="largura">
+  <h2>Experiência</h2>
+  <article class="cargo"><p class="quando">Desde janeiro de 2023</p>
+    <div><h3>Analista de desenvolvimento</h3><p class="onde">Fóton Informática</p>
+      <p>Desenvolvo e evoluo sistemas bancários de alta criticidade, em três frentes.</p>
+      <ul class="frentes">
+        <li><strong>Gestão de caixas eletrônicos</strong>Backend em Java EE e Oracle, integração com o core bancário via ISO 8583 e SOAP, e interfaces em Angular.</li>
+        <li><strong>Monitoramento</strong>Microsserviços em Java 17, Spring Boot 3 e Spring Cloud, com processamento assíncrono e autenticação JWT.</li>
+        <li><strong>Integração com hardware</strong>Middleware em Java para a comunicação com os dispositivos do terminal: dispensador de cédulas, leitora de cartão e PIN pad.</li>
+      </ul></div></article>
+  <article class="cargo"><p class="quando">Dezembro de 2021 a janeiro de 2023</p>
+    <div><h3>Estagiário de desenvolvimento</h3><p class="onde">Fóton Informática</p>
+      <p>Desenvolvi interfaces em Angular para terminais de autoatendimento e para o módulo administrativo, com componentes reutilizáveis e acessibilidade em Libras e síntese de voz.</p></div></article>
+  <article class="cargo"><p class="quando">Outubro de 2017 a janeiro de 2023</p>
+    <div><h3>Desenvolvedor full stack</h3><p class="onde">Força Aérea Brasileira</p>
+      <p>Desenvolvi aplicações web para automatizar processos internos, com PHP, JavaScript e MySQL. Também refatorei sistemas legados e administrei portais corporativos em Joomla.</p></div></article>
+</div></section>
+<section class="saber"><div class="largura">
+  <div><h2>Tecnologias</h2>
+  <dl><div><dt>Backend</dt><dd>Java, Spring Boot, Spring Cloud, Java EE e PHP</dd></div>
+    <div><dt>Frontend</dt><dd>Angular, TypeScript, RxJS, Ionic, JavaScript e React</dd></div>
+    <div><dt>Integração</dt><dd>ISO 8583, SOAP, REST, WebSocket e XFS/JXFS</dd></div>
+    <div><dt>Dados e infraestrutura</dt><dd>Oracle, PostgreSQL, MySQL, Redis, Docker e WildFly</dd></div></dl></div>
+  <div><h2>Formação</h2>
+  <dl><div><dt>Bacharelado em Sistemas de Informação</dt><dd>Instituto Federal de Goiás</dd></div>
+    <div><dt>Técnico em Informática para Internet</dt><dd>Instituto Federal de Goiás, 2013 a 2015</dd></div>
+    <div><dt>Certificados de Angular e de JavaScript</dt><dd>DevMedia, 2022 e 2020</dd></div></dl></div>
+</div></section>
+</main>
+<footer class="contato" id="contato">
+  <div><h2>Contato</h2>
+  <ul><li><a href="mailto:vanderlidev@gmail.com">vanderlidev@gmail.com</a></li><li><a href="https://www.linkedin.com/in/vanderli-rodrigues-9a30ba15a/">LinkedIn</a></li><li><a href="https://github.com/vanderlivrlj">GitHub</a></li></ul></div>
+  <div class="faixa" aria-hidden="true"></div>
+</footer>
+</body>
+</html>
